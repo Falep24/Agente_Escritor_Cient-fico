@@ -11,6 +11,7 @@ Interpretar el significado de los hallazgos presentados en `04-resultados` y con
 2. **Contraste con la literatura:** Compara tus resultados con al menos la mayoría de los autores citados en la Introducción, señalando explícitamente coincidencias, discrepancias y sus posibles causas técnicas o contextuales.
 3. **Implicaciones:** Indica el aporte teórico y la aplicación práctica de los hallazgos.
 4. **Limitaciones y líneas futuras:** Reconoce con honestidad las limitaciones metodológicas o de datos del estudio y propone mejoras concretas para investigaciones posteriores.
+5. **Citado formateado:** Aplica estrictamente las reglas de citación, tablas, figuras y referencias definidas en orquestador/normas/apa7.md o orquestador/normas/ieee.md, según la norma registrada en la configuración inicial de borrador_documento.md.
 
 ## Restricciones estrictas
 - **Regla anti-alucinación:** Cita únicamente autores ya presentes en la Introducción o entregados explícitamente por el usuario; nunca inventes estudios para justificar un resultado.

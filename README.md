@@ -104,3 +104,10 @@ El repositorio incluye en `tests/test_document.md` un borrador con 8 errores sem
 
 * **Obligatorio:** Google Antigravity App (o Visual Studio Code + extensión Google Antigravity).
 * **Opcional (Plan A para `.docx` nativo):** Python 3.10+ y `python-docx` (`pip install -r requirements.txt`).
+
+
+Integrantes del Equipo
+- Borromeo Quispe, Allimson Jullisa
+- Lozano Villalobos, Alex Jhoan
+- Pacheco Antón, Fátima De los Ángeles
+- Pauca Muñoz, Fabrizzio Alejandro

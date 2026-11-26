@@ -37,6 +37,10 @@ def configurar_documento(doc: Document) -> None:
 
 
 def agregar_texto_formateado(paragraph, texto: str, font_size: int = 12, bold_default: bool = False) -> None:
+
+    # Formatear texto LaTex
+    texto = limpiar_latex(texto)
+    
     """Interpreta **negrita** y *cursiva* en línea dentro de un párrafo."""
     patron = re.compile(r"(\*\*.*?\*\*|\*[^\*]+?\*)")
     partes = patron.split(texto)
@@ -205,6 +209,26 @@ def exportar_markdown_a_word() -> None:
 
     doc.save(OUTPUT_DOCX)
     print(f"OK: Documento exportado correctamente en '{OUTPUT_DOCX.name}'.")
+
+def limpiar_latex(texto: str) -> str:
+    """Convierte expresiones LaTeX simples a texto académico Unicode limpio."""
+    reemplazos = {
+        r"\ln": "ln", r"\log": "log", r"\exp": "exp",
+        r"\times": "×", r"\cdot": "·", r"\pm": "±",
+        r"\leq": "≤", r"\le": "≤", r"\geq": "≥", r"\ge": "≥",
+        r"\neq": "≠", r"\approx": "≈", r"\infty": "∞",
+        r"\alpha": "α", r"\beta": "β", r"\gamma": "γ",
+        r"\sigma": "σ", r"\mu": "μ", r"\lambda": "λ", r"\pi": "π",
+        r"\sum": "∑", r"\sqrt": "√",
+    }
+    # Quitar delimitadores $$...$$ y $...$
+    texto = re.sub(r"\$\$(.*?)\$\$", r"\1", texto)
+    texto = re.sub(r"\$([^\$]+?)\$", r"\1", texto)
+    for cmd, uni in reemplazos.items():
+        texto = texto.replace(cmd, uni)
+    # Limpiar llaves sobrantes de subíndices/superíndices simples: x_{i} -> x_i
+    texto = re.sub(r"([_^])\{([^{}]+)\}", r"\1\2", texto)
+    return texto
 
 
 if __name__ == "__main__":

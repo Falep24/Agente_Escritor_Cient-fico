@@ -1,7 +1,7 @@
 # Resumen Técnico del Proyecto (`datos_proyecto.md`)
 
 **Título:** Estimación temprana de la incidencia semanal de dengue mediante un modelo predictivo CNN-1D multivariado para la vigilancia epidemiológica en la región Piura frente al Fenómeno El Niño  
-**Autor:** Fabrizzio Alejandro Pauca Muñoz  
+**Equipo:** Borromeo Quispe Allimson Jullisa, Lozano Villalobos Alex Jhoan, Pacheco Antón Fátima De los Angeles, Fabrizzio Alejandro Pauca Muñoz  
 **Docente:** Ciro Rodríguez Rodríguez  
 **Institución:** Universidad Nacional Federico Villarreal — Facultad de Ingeniería Electrónica e Informática (Escuela Profesional de Ingeniería Informática), Lima, Perú (2026)  
 **Fuentes de extracción:** Artículo científico del proyecto (`Articulo_Cientifico_Dengue_Piura_CNN1D.docx` / PDF) y cuaderno de modelado [`notebooks/casos_dengue_piura_CNN_1D.ipynb`](notebooks/casos_dengue_piura_CNN_1D.ipynb).

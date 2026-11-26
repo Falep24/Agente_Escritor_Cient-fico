@@ -1,15 +1,16 @@
-# Archivos temporales y de pruebas del agente
-borrador_documento.md
+# Archivos de trabajo generados en la raíz (se regeneran en cada ejecución)
+/borrador_documento.md
+/articulo_final.docx
+/articulo_final.html
 *.tmp
 *.bak
 
-# Basura del sistema operativo (Windows / macOS)
+# Basura del sistema operativo
 Thumbs.db
 Desktop.ini
 .DS_Store
 
-# Configuraciones locales del editor (opcional si no compartes settings)
+# Configuraciones locales y entorno
 .vscode/
-
-# Seguridad preventiva (si luego agregas scripts con API keys)
+__pycache__/
 .env

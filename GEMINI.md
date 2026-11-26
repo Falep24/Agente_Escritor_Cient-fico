@@ -38,3 +38,8 @@ Una vez que el usuario responda, registra la configuración elegida como un bloq
 7. **Auditoría integral y bucle de corrección:** Ejecuta `09-auditoria-documento`.
    - Si el dictamen es **`REQUIERE CORRECCIÓN`**, informa los hallazgos críticos, vuelve a ejecutar únicamente los skills responsables de esos fallos y re-audita hasta obtener **`APROBADO`**.
    - Si el dictamen es **`APROBADO`**, ejecuta en la terminal `python scripts/exportar_word.py` para generar/actualizar `articulo_final.docx` y presenta el resumen final al usuario.
+
+- **Exportación a Word (con respaldo automático):**
+  1. Verifica en la terminal si Python y `python-docx` están disponibles ejecutando `python scripts/exportar_word.py`.
+  2. Si el comando se ejecuta con éxito, informa que se generó/actualizó `articulo_final.docx`.
+  3. Si Python o `python-docx` no están instalados en el equipo, **no te detengas**: genera directamente el archivo `articulo_final.html` en la raíz del proyecto traduciendo `borrador_documento.md` a HTML5 limpio (UTF-8) con CSS académico compatible con Microsoft Word (hoja A4, márgenes 2.54 cm, Times New Roman 12 pt, interlineado 1.5, tablas con bordes limpios y sangría francesa en la sección de Referencias) e indica al usuario que puede abrirlo directamente con Word.
